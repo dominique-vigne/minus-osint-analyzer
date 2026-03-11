@@ -1,0 +1,2 @@
+This is an example text to test MINUS.
+It contains several words for frequency and TF-IDF analysis.
